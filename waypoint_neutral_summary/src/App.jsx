@@ -135,7 +135,7 @@ const Track = {
 const C = {
   ink: "#122B33",
   inkSoft: "#3D5860",
-  paper: "#F7F9F8",
+  paper: "#FFFFFF",
   card: "#FFFFFF",
   sea: "#DCE9E6",
   seaDeep: "#9FBFB8",
@@ -2188,7 +2188,7 @@ __mode: c.studyMode === "cards" ? "cards" : "browse", __cardsCity: c.cardsCity |
       <style>{GLOBAL_CSS}</style>
       {!pid && !previewGoodbye && <ParticipantModal onSubmit={startSession} />}
       <header style={{
-        position: "sticky", top: 0, zIndex: 10, background: "rgba(247,249,248,0.92)",
+        position: "sticky", top: 0, zIndex: 10, background: "rgba(255,255,255,0.92)",
         backdropFilter: "blur(8px)", borderBottom: `1px solid ${C.line}`,
       }}>
         <div className="wp-header" style={{ maxWidth: 1080, margin: "0 auto", padding: "10px 16px" }}>
